@@ -182,6 +182,7 @@ Solutions are added as I solve and submit problems on LeetCode.
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/MSAHITHI76/Daily_Code/tree/master/1254-number-of-closed-islands) |
+| [2076-process-restricted-friend-requests](https://github.com/MSAHITHI76/Daily_Code/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/MSAHITHI76/Daily_Code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
 |  |
@@ -220,6 +221,7 @@ Solutions are added as I solve and submit problems on LeetCode.
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/MSAHITHI76/Daily_Code/tree/master/2076-process-restricted-friend-requests) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/MSAHITHI76/Daily_Code/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
