@@ -68,6 +68,7 @@ Solutions are added as I solve and submit problems on LeetCode.
 | [0009-palindrome-number](https://github.com/MSAHITHI76/Daily_Code/tree/master/0009-palindrome-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MSAHITHI76/Daily_Code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MSAHITHI76/Daily_Code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1201-ugly-number-iii](https://github.com/MSAHITHI76/Daily_Code/tree/master/1201-ugly-number-iii) |
 | [2409-count-days-spent-together](https://github.com/MSAHITHI76/Daily_Code/tree/master/2409-count-days-spent-together) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/MSAHITHI76/Daily_Code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/MSAHITHI76/Daily_Code/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -105,6 +106,7 @@ Solutions are added as I solve and submit problems on LeetCode.
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/MSAHITHI76/Daily_Code/tree/master/1201-ugly-number-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MSAHITHI76/Daily_Code/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sorting
 |  |
@@ -270,4 +272,28 @@ Solutions are added as I solve and submit problems on LeetCode.
 |  |
 | ------- |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/MSAHITHI76/Daily_Code/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MSAHITHI76/Daily_Code/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MSAHITHI76/Daily_Code/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MSAHITHI76/Daily_Code/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MSAHITHI76/Daily_Code/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MSAHITHI76/Daily_Code/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/MSAHITHI76/Daily_Code/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
