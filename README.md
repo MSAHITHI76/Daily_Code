@@ -88,6 +88,7 @@ Solutions are added as I solve and submit problems on LeetCode.
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/MSAHITHI76/Daily_Code/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/MSAHITHI76/Daily_Code/tree/master/1882-process-tasks-using-servers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MSAHITHI76/Daily_Code/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2301-match-substring-after-replacement](https://github.com/MSAHITHI76/Daily_Code/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/MSAHITHI76/Daily_Code/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/MSAHITHI76/Daily_Code/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/MSAHITHI76/Daily_Code/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -131,6 +132,7 @@ Solutions are added as I solve and submit problems on LeetCode.
 | [0020-valid-parentheses](https://github.com/MSAHITHI76/Daily_Code/tree/master/0020-valid-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/MSAHITHI76/Daily_Code/tree/master/1202-smallest-string-with-swaps) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/MSAHITHI76/Daily_Code/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/MSAHITHI76/Daily_Code/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/MSAHITHI76/Daily_Code/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/MSAHITHI76/Daily_Code/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/MSAHITHI76/Daily_Code/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -147,6 +149,7 @@ Solutions are added as I solve and submit problems on LeetCode.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MSAHITHI76/Daily_Code/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/MSAHITHI76/Daily_Code/tree/master/1202-smallest-string-with-swaps) |
+| [2301-match-substring-after-replacement](https://github.com/MSAHITHI76/Daily_Code/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/MSAHITHI76/Daily_Code/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/MSAHITHI76/Daily_Code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/MSAHITHI76/Daily_Code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -306,4 +309,8 @@ Solutions are added as I solve and submit problems on LeetCode.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/MSAHITHI76/Daily_Code/tree/master/1201-ugly-number-iii) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/MSAHITHI76/Daily_Code/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
